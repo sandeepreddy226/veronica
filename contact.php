@@ -15,8 +15,8 @@
         </div>
     </div>
 </section>
-<section class="contact-one section-space-t">
-    <div class="container contact-one__container">
+<section class="contact-one">
+    <!-- <div class="container contact-one__container">
         <div class="contact-one__top">
             <div class="contact-one__title-box">
                 <div class="contact-one__title-shape" data-aos="fade-right" data-aos-anchor-placement="top-bottom" data-aos-duration="1300" data-aos-delay="100">
@@ -25,7 +25,7 @@
                 <h2 class="contact-one__title bw-reveal-text-2">Contact now</h2>
             </div>
         </div>
-    </div>
+    </div> -->
     <div class="contact-one__wrapper img-move-wrap">
         <div class="contact-one__bg img-move-lr" style="background-image: url(assets/images/backgrounds/contact-bg-1-1.jpg);"></div>
         <div class="container">
