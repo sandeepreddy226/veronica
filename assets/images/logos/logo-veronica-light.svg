@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 76" fill="none" role="img" aria-label="Veronica Studio's">
+  <path d="M6 6H26L40 34L54 6H74V58H56V30L42 58H38L24 30V58H6V6Z" fill="#FF3538"/>
+  <text x="86" y="34" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="700" fill="#FFFFFF" letter-spacing="0.5">VERONICA STUDIO'S</text>
+  <text x="86" y="54" font-family="Arial, Helvetica, sans-serif" font-size="7.5" fill="#B8B8B8" letter-spacing="2.2">CAPTURING MOMENTS, CREATING MEMORIES</text>
+  <line x1="86" y1="60" x2="118" y2="60" stroke="#4A4A4A" stroke-width="0.6"/>
+  <line x1="210" y1="60" x2="292" y2="60" stroke="#4A4A4A" stroke-width="0.6"/>
+</svg>

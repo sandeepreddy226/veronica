@@ -1,0 +1,187 @@
+:root {
+  --conlive-text: #869390;
+  --conlive-white2: #ededed;
+  --conlive-white: #ffffff;
+  --conlive-text-rgb: toRGB(#869390);
+  --conlive-black: #050d22;
+  --conlive-black-rgb: toRGB(#010f0b);
+  --conlive-black2: #1b2748;
+  --conlive-black2-rgb: toRGB(#082820);
+  --conlive-black3: #394871;
+  --conlive-black3-rgb: toRGB(#394871);
+}
+
+.contact-one__wrapper,
+.sticky-header--cloned,
+body,
+body.boxed-wrapper .page-wrapper {
+  background-color: var(--conlive-black);
+}
+
+.client-carousel .client-carousel__one .client-carousel__one__item:hover,
+.topbar-one {
+  background-color: var(--conlive-black);
+}
+
+.about-one__inner {
+  background-color: var(--conlive-black);
+  border: 1px solid var(--conlive-black3);
+  box-shadow: 0px 4px 80px 0px rgba(0, 0, 0, 0.6);
+}
+
+.service-one__item {
+  background-color: var(--conlive-black);
+  color: var(--conlive-white);
+}
+
+.about-one__content__list li:hover span,
+.service-one__item__title {
+  color: var(--conlive-white);
+}
+
+.work-process-one__item__icon__inner,
+.work-process-one__item,
+.blog-card,
+.portfolio-one,
+.team-one,
+.testimonials-card,
+.contact-one__form .form-one__group,
+.contact-one__info {
+  background-color: var(--conlive-black);
+}
+
+.form-one .bootstrap-select > .dropdown-toggle,
+.form-one input[type=text],
+.form-one input[type=email],
+.form-one textarea {
+  background-color: transparent;
+}
+
+.testimonials-card__rating,
+.blog-card__user__name,
+.contact-one__info__text a,
+.contact-one__info__text {
+  color: var(--conlive-white);
+}
+
+.service-one__item__top,
+.barnds-one__inner,
+.barnds-one__text,
+.why-choose-one__booking,
+.why-choose-one__experiance,
+.testimonials-card__top,
+.contact-one__info__item:last-child {
+  border-color: var(--conlive-black3);
+}
+
+.contact-one__overlay {
+  background: linear-gradient(90deg, #1b2748 33.55%, rgba(27, 39, 72, 0) 100%);
+}
+
+.why-choose-one,
+.contact-one {
+  background-color: var(--conlive-black2);
+}
+
+.why-choose-one__bg::after {
+  background: linear-gradient(-90deg, #1b2748 33.55%, rgba(27, 39, 72, 0.1) 100%);
+}
+
+.why-choose-one__experiance__text,
+.why-choose-one__booking__text {
+  color: var(--conlive-white2);
+}
+
+.portfolio-one {
+  padding-bottom: 0;
+}
+
+.work-process-one__item {
+  border-color: var(--conlive-black3);
+}
+
+.blog-card {
+  border: none;
+}
+
+.blog-card__content {
+  border: 1px solid var(--conlive-black3);
+  border-bottom: none;
+  transition: all 500ms ease;
+}
+
+.blog-card:hover {
+  border-color: var(--conlive-white);
+}
+
+.blog-card:hover .blog-card__content {
+  background-color: var(--conlive-black3);
+}
+
+.blog-card__meta {
+  background-color: #19223a;
+}
+
+.blog-card__meta li:last-child {
+  border-color: var(--conlive-black3);
+}
+
+.main-header__info,
+.work-process-one__item__icon::after {
+  border-color: rgba(var(--conlive-white-rgb), 0.2);
+}
+
+.main-menu .main-menu__list > li > a,
+.why-choose-one__item__icon,
+.work-process-one__item__icon__inner,
+.testimonials-card__name,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--conlive-white);
+}
+
+.main-header__cart,
+.main-header__search {
+  color: var(--conlive-text);
+}
+
+.work-process-one__item:hover .work-process-one__item__icon__inner {
+  color: var(--conlive-black);
+}
+
+.sec-title__tagline {
+  color: var(--conlive-text);
+}
+
+.sec-title__tagline__border {
+  background-color: var(--conlive-black);
+  border-color: var(--conlive-white);
+}
+
+.about-one .conlive-btn > i {
+  border: none;
+}
+.about-one .conlive-btn > i span {
+  background-color: var(--conlive-white);
+}
+
+.demo-one__btns {
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+.portfolio-one .conlive-owl__carousel--basic-nav.owl-carousel .owl-nav button {
+  color: var(--conlive-white);
+}
+
+.why-choose-one .conlive-btn {
+  color: var(--conlive-black);
+  background-color: var(--conlive-white);
+}
+.why-choose-one .conlive-btn:hover {
+  color: var(--conlive-white);
+}
+/*# sourceMappingURL=conlive-dark.css.map */
